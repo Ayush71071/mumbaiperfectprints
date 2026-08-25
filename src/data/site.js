@@ -36,7 +36,8 @@ export const business = {
   address:
     'Gala no.9, B, Perfect Prints, J.Industrial Estate, Kanchpada, Malad (w), Mumbai, Maharashtra 400064',
   hours: 'Open · Closes 6 pm',
-  mapsShareLink: 'https://share.google/dk4xQLDhWTPBAA2NY',
+  mapsShareLink:
+    'https://www.google.com/maps/place/Perfect+Prints/@19.1904467,72.8369203,17.5z/data=!4m6!3m5!1s0x3be7b7787c0f782d:0xc342c36b902bd307!8m2!3d19.1890756!4d72.8377204!16s%2Fg%2F11k9dbr013?entry=ttu&g_ep=EgoyMDI2MDgxOS4wIKXMDSoASAFQAw%3D%3D',
   mapsEmbed:
     'https://www.google.com/maps?q=Perfect+Prints,+Gala+no.9,+B,+J.Industrial+Estate,+Kanchpada,+Malad+West,+Mumbai,+Maharashtra+400064&output=embed',
 }

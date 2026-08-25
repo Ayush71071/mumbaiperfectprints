@@ -1,4 +1,5 @@
 import ContactBanner from './components/ContactBanner'
+import Chatbot from './components/Chatbot'
 import Footer from './components/Footer'
 import Gallery from './components/Gallery'
 import Header from './components/Header'
@@ -31,6 +32,7 @@ export default function App() {
       </main>
 
       <Footer />
+      <Chatbot />
     </>
   )
 }

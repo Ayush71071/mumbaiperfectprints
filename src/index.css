@@ -92,6 +92,118 @@
   }
 }
 
+.chatbot-panel {
+  animation: chatbot-enter 0.22s ease-out both;
+  transform-origin: bottom right;
+}
+
+.chatbot-ping {
+  animation: chatbot-ping 2.4s ease-out infinite;
+  opacity: 0.22;
+}
+
+@keyframes chatbot-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes chatbot-ping {
+  0%,
+  55%,
+  100% {
+    transform: scale(1);
+    opacity: 0.22;
+  }
+  25% {
+    transform: scale(1.35);
+    opacity: 0;
+  }
+}
+
+.location-map-preview {
+  background:
+    radial-gradient(circle at 82% 20%, rgba(249, 115, 22, 0.34), transparent 25%),
+    linear-gradient(135deg, #262044 0%, #392b75 52%, #6c4ee3 100%);
+}
+
+.map-road {
+  position: absolute;
+  height: 22px;
+  border: 2px solid rgba(255, 255, 255, 0.16);
+  border-left: 0;
+  border-right: 0;
+  transform: rotate(-24deg);
+}
+
+.map-road-one {
+  top: 38%;
+  left: -8%;
+  width: 62%;
+}
+
+.map-road-two {
+  top: 62%;
+  left: 36%;
+  width: 76%;
+  transform: rotate(38deg);
+}
+
+.map-road-three {
+  top: 5%;
+  left: 58%;
+  width: 22%;
+  transform: rotate(74deg);
+}
+
+.map-road-four {
+  top: 76%;
+  left: -6%;
+  width: 53%;
+  transform: rotate(8deg);
+}
+
+.map-label {
+  position: absolute;
+  color: rgba(255, 255, 255, 0.35);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.map-label-one {
+  top: 18%;
+  left: 37%;
+  transform: rotate(-10deg);
+}
+
+.map-label-two {
+  right: 14%;
+  bottom: 20%;
+  transform: rotate(18deg);
+}
+
+.map-pin-badge {
+  animation: map-pin-pulse 2.8s ease-in-out infinite;
+}
+
+@keyframes map-pin-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.25);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(255, 255, 255, 0);
+  }
+}
+
 /* ------------------------------------------------------------------
    Hero
 

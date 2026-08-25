@@ -36,6 +36,13 @@ export const MailIcon = (p) => (
   </Svg>
 )
 
+export const MessageIcon = (p) => (
+  <Svg {...p}>
+    <path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H7l-4 2 1.5-4A7.5 7.5 0 1 1 20 11.5Z" />
+    <path d="M8 11.5h.01M12 11.5h.01M16 11.5h.01" strokeWidth="2.5" />
+  </Svg>
+)
+
 export const MapPinIcon = (p) => (
   <Svg {...p}>
     <path d="M20 10.5c0 5.5-8 11.5-8 11.5s-8-6-8-11.5a8 8 0 0 1 16 0Z" />
