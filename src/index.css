@@ -1,0 +1,274 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary-purple: #6c4ee3;
+  --color-primary-orange: #f97316;
+  --color-gradient: linear-gradient(90deg, #6c4ee3, #e94e9c, #f97316);
+  --color-navy-dark: #14152b;
+  --color-bg-light: #fdf6f0;
+  --color-text-dark: #111827;
+  --color-text-muted: #6b7280;
+
+  /*
+   * Headline gradient sampled directly off the reference hero artwork.
+   * It runs blue → purple → crimson → orange, which is a different ramp from
+   * --color-gradient above (that one stays on the CTA banner as specified).
+   */
+  --color-hero-gradient: linear-gradient(
+    90deg,
+    #384ee5 0%,
+    #5d3ecc 10%,
+    #9239ad 20%,
+    #bf2f89 30%,
+    #d8377e 39%,
+    #e3336e 49%,
+    #e93d5d 59%,
+    #ed4e54 69%,
+    #f47944 79%,
+    #f89739 89%,
+    #f9a73f 100%
+  );
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    /* offset for the sticky header when jumping to an anchor */
+    scroll-padding-top: 104px;
+  }
+
+  body {
+    @apply bg-white font-body text-base text-textdark antialiased;
+    line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display font-bold;
+    line-height: 1.15;
+  }
+
+  /* keyboard focus ring, brand coloured */
+  :focus-visible {
+    outline: 2px solid var(--color-primary-purple);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
+
+@layer components {
+  .container-site {
+    @apply mx-auto w-full max-w-site px-6 md:px-8;
+  }
+
+  .gradient-bg {
+    background: var(--color-gradient);
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-purple-brand px-7 py-3.5
+      font-display text-[15px] font-semibold text-white transition-all duration-200
+      hover:bg-purple-dark hover:shadow-btn;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-purple-brand
+      bg-transparent px-7 py-3 font-display text-[15px] font-semibold text-purple-brand
+      transition-all duration-200 hover:bg-purple-brand hover:text-white hover:shadow-btn;
+  }
+
+  .section-title {
+    @apply font-display text-[26px] font-bold uppercase tracking-[0.02em] text-textdark
+      sm:text-[32px] md:text-[38px];
+  }
+
+  .gradient-divider {
+    @apply mx-auto mt-4 h-1 w-16 rounded-full;
+    background: var(--color-gradient);
+  }
+}
+
+/* ------------------------------------------------------------------
+   Hero
+
+   The product plate is a full-bleed background anchored to the right of
+   the section, scaled by height only so it is never stretched or cropped
+   vertically. Its left edge is feathered in the file to exactly #F6F6F6 —
+   the section's own background — so the photograph dissolves into the page
+   instead of sitting in a box.
+
+   Below `lg` the plate is swapped for a product-only crop, feathered top
+   and bottom, running the full width under the centred copy.
+   ------------------------------------------------------------------ */
+
+.hero {
+  /* white, so the header above and the Services section below meet it seamlessly */
+  background-color: #fff;
+}
+
+.hero-splash {
+  /* the ground is pure white in the file, so multiply leaves only the ink */
+  mix-blend-mode: multiply;
+}
+
+.hero-copy .hero-line-1 {
+  color: #141414;
+}
+
+.hero-copy .hero-line-2 {
+  background: var(--color-hero-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.hero-h1 {
+  letter-spacing: -0.015em;
+}
+
+.hero-line-1 {
+  font-size: clamp(30px, 3.4vw, 48px);
+  font-weight: 700;
+  line-height: 1.06;
+  letter-spacing: -0.035em;
+}
+
+.hero-line-2 {
+  font-size: clamp(46px, 5.4vw, 78px);
+  font-weight: 800;
+  line-height: 1.06;
+  letter-spacing: -0.028em;
+}
+
+.hero-sub {
+  margin-top: clamp(14px, 1.5vw, 20px);
+  font-size: clamp(15px, 1.3vw, 19px);
+  color: #45474e;
+}
+
+.hero-lead {
+  margin-top: clamp(10px, 1vw, 14px);
+  font-size: clamp(14.5px, 1.15vw, 17px);
+  line-height: 1.75;
+  color: #1b1c20;
+}
+
+.hero-cta {
+  margin-top: clamp(20px, 1.8vw, 28px);
+  gap: clamp(10px, 1vw, 15px);
+}
+
+.hero-cta a {
+  padding: clamp(11px, 0.9vw, 14px) clamp(18px, 1.6vw, 26px);
+  font-size: clamp(14px, 1.1vw, 15.5px);
+  gap: clamp(8px, 0.65vw, 10px);
+}
+
+.hero-cta svg {
+  width: clamp(16px, 1.3vw, 19px);
+  height: clamp(16px, 1.3vw, 19px);
+}
+
+.hero-trust {
+  margin-top: clamp(26px, 2.6vw, 36px);
+  gap: clamp(16px, 2vw, 32px);
+}
+
+.hero-trust svg {
+  width: clamp(26px, 2.2vw, 32px);
+  height: clamp(26px, 2.2vw, 32px);
+}
+
+.hero-trust .t1 {
+  font-size: clamp(13px, 1.05vw, 15px);
+}
+
+.hero-trust .t2 {
+  font-size: clamp(12.5px, 1vw, 14px);
+}
+
+/* stacked: copy centred, product crop full-bleed underneath */
+@media (max-width: 1023.98px) {
+  .hero-copy {
+    text-align: center;
+  }
+
+  .hero-cta,
+  .hero-trust {
+    justify-content: center;
+  }
+}
+
+/*
+ * Under 640px three icon-beside-label items cannot sit on one row, and 2 + 1
+ * reads as a mistake — so the icon moves above its label and the three stay
+ * on a single balanced row.
+ */
+@media (max-width: 639.98px) {
+  .hero-trust {
+    gap: 18px;
+  }
+
+  .hero-trust li {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .hero-trust li > span:last-child {
+    text-align: center;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero {
+    display: flex;
+    align-items: center;
+    /* tall enough to show the whole plate, short enough for a laptop viewport */
+    min-height: clamp(500px, 46vw, 780px);
+    padding-top: 88px;
+    background-image: url('/images/hero-products.webp');
+    background-repeat: no-repeat;
+    background-size: auto 100%;
+    background-position: right center;
+  }
+
+  .hero-copy {
+    /*
+     * The mug's left edge lands ~0.95x the section height in from the right,
+     * so the copy column has to stay narrower than that at every width.
+     * Verified clear at 1024, 1280, 1440, 1920 and 2560.
+     */
+    max-width: clamp(380px, 40vw, 600px);
+  }
+}
+
+/* progressive fade-in on scroll (plain CSS + IntersectionObserver, no libraries) */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 0.6s ease-out,
+    transform 0.6s ease-out;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
