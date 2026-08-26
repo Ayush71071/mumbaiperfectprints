@@ -20,7 +20,7 @@ npm run build
 
 `npm run build` writes everything to `/dist`, including `.htaccess`.
 
-## Deploying to Hostinger
+## Deploying to Vercel
 
 1. Run `npm run build`.
 2. Upload the **contents** of `/dist` (not the folder itself) into `public_html`.
