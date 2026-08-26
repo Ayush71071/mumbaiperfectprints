@@ -13,9 +13,11 @@ export default function Logo({ tone = 'light', className = '' }) {
       aria-label={`${business.name} — home`}
     >
       <img
-        src="/images/favicon.svg"
+        src="/images/logo-mark.png"
         alt=""
-        className="h-11 w-11 shrink-0 transition-transform duration-200 group-hover:scale-105"
+        width="232"
+        height="252"
+        className="h-11 w-auto shrink-0 transition-transform duration-200 group-hover:scale-105"
         aria-hidden="true"
       />
 

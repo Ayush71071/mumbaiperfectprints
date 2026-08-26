@@ -37,7 +37,8 @@ npm run build
 | `src/components/Icons.jsx` | Every icon, inline SVG. No icon package. |
 | `src/index.css` | Design tokens as CSS variables + button/section component classes. |
 | `tailwind.config.js` | Brand colours, fonts, shadows, gradient. |
-| `public/images/` | WebP assets + favicon. |
+| `public/images/` | WebP photo assets + the Perfect Prints logo mark and icons. |
+| `public/favicon.ico` | Tab icon (16/32/48/64), generated from the logo mark. |
 | `public/.htaccess` | Copied verbatim into `/dist` at build time. |
 
 ## Design tokens
