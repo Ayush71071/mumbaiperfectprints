@@ -12,15 +12,12 @@ export default function Logo({ tone = 'light', className = '' }) {
       className={`group flex items-center gap-3 ${className}`}
       aria-label={`${business.name} — home`}
     >
-      <span
-        className="grid h-11 w-11 shrink-0 place-items-center rounded-full font-display text-[22px]
-          font-extrabold leading-none text-white shadow-[0_4px_12px_rgba(108,78,227,0.35)]
-          transition-transform duration-200 group-hover:scale-105"
-        style={{ background: 'var(--color-gradient)' }}
+      <img
+        src="/images/favicon.svg"
+        alt=""
+        className="h-11 w-11 shrink-0 transition-transform duration-200 group-hover:scale-105"
         aria-hidden="true"
-      >
-        P
-      </span>
+      />
 
       <span className="flex flex-col leading-none">
         <span
