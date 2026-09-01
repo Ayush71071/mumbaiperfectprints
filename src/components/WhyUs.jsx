@@ -19,12 +19,12 @@ export default function WhyUs() {
               >
                 <span
                   className={`grid h-14 w-14 place-items-center rounded-full text-white transition-transform
-                    duration-300 hover:scale-110 sm:h-[68px] sm:w-[68px] ${badge}`}
+                    duration-300 hover:scale-110 active:scale-95 sm:h-[68px] sm:w-[68px] ${badge}`}
                   aria-hidden="true"
                 >
                   <Icon className="h-7 w-7 sm:h-8 sm:w-8" />
                 </span>
-                <span className="mt-4 max-w-[150px] font-display text-[13px] font-medium leading-snug text-white sm:text-[15px]">
+                <span className="mt-4 max-w-[180px] font-display text-[14px] font-medium leading-snug text-white sm:text-[15px]">
                   {label}
                 </span>
               </li>

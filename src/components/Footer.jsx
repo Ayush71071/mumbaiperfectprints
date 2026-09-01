@@ -20,8 +20,8 @@ const socials = [
 export default function Footer() {
   return (
     <footer className="bg-navy-dark text-white">
-      <div className="container-site pb-8 pt-16 md:pt-20">
-        <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-[1.2fr_0.8fr_1.2fr] lg:gap-10">
+      <div className="container-site pb-8 pt-12 md:pt-16 lg:pt-20">
+        <div className="grid gap-8 md:gap-12 md:grid-cols-2 lg:grid-cols-[1.2fr_0.8fr_1.2fr] lg:gap-10">
           <div>
             <Logo tone="dark" />
             <p className="mt-5 max-w-sm text-[15px] leading-relaxed text-white/65">
@@ -64,7 +64,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <MailIcon className="h-5 w-5 shrink-0 text-purple-light" />
-                <a href={business.email.href} className="break-all text-white/65 transition-colors duration-200 hover:text-white">{business.email.display}</a>
+                <a href={business.email.href} className="break-words text-white/65 transition-colors duration-200 hover:text-white">{business.email.display}</a>
               </li>
               <li className="flex items-center gap-2 text-[14px] font-medium text-[#3DD68C]">
                 <span className="h-2 w-2 rounded-full bg-[#3DD68C]" aria-hidden="true" />
@@ -75,7 +75,7 @@ export default function Footer() {
         </div>
 
         <div className="location-map mt-14 overflow-hidden rounded-2xl border border-white/10">
-          <div className="location-map-preview relative min-h-[280px] overflow-hidden p-6 md:min-h-[320px] md:p-10">
+          <div className="location-map-preview relative min-h-[320px] overflow-hidden p-6 md:min-h-[360px] md:p-10">
             <div className="map-road map-road-one" aria-hidden="true" />
             <div className="map-road map-road-two" aria-hidden="true" />
             <div className="map-road map-road-three" aria-hidden="true" />
@@ -114,7 +114,8 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-white/10 py-6">
-        <p className="container-site text-center text-[13px] text-white/50">© 2024 Perfect Prints. All Rights Reserved.</p>
+        <p className="container-site text-center text-[14px] text-white/50">© 2024 Perfect Prints. All Rights Reserved.</p>
+        <p className="container-site mt-2 text-center text-[14px] text-white/50">Managed by Tcongs Infotech</p>
       </div>
     </footer>
   )

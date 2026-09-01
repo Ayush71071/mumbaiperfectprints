@@ -54,7 +54,7 @@ export default function Lightbox({ items, index, onClose, onIndexChange }) {
         type="button"
         onClick={onClose}
         aria-label="Close gallery"
-        className="absolute right-4 top-4 grid h-11 w-11 place-items-center rounded-full bg-white/10
+        className="absolute top-6 right-6 md:top-4 md:right-4 grid h-11 w-11 place-items-center rounded-full bg-white/10
           text-white transition-colors duration-200 hover:bg-white/25"
       >
         <CloseIcon />
@@ -64,8 +64,8 @@ export default function Lightbox({ items, index, onClose, onIndexChange }) {
         type="button"
         onClick={prev}
         aria-label="Previous image"
-        className="absolute left-3 grid h-11 w-11 place-items-center rounded-full bg-white/10 text-white
-          transition-colors duration-200 hover:bg-white/25 sm:left-6"
+        className="absolute left-2 sm:left-6 grid h-11 w-11 place-items-center rounded-full bg-white/10 text-white
+          transition-colors duration-200 hover:bg-white/25"
       >
         <ChevronLeftIcon />
       </button>
@@ -76,7 +76,7 @@ export default function Lightbox({ items, index, onClose, onIndexChange }) {
           alt={item.alt}
           className="mx-auto max-h-[72vh] w-auto rounded-2xl object-contain shadow-2xl"
         />
-        <figcaption className="mt-4 font-display text-sm font-medium text-white/85">
+        <figcaption className="mt-4 font-display text-[clamp(13px,2vw,16px)] font-medium text-white/85">
           {item.caption}
           <span className="ml-2 text-white/50">
             {index + 1} / {items.length}
@@ -88,8 +88,8 @@ export default function Lightbox({ items, index, onClose, onIndexChange }) {
         type="button"
         onClick={next}
         aria-label="Next image"
-        className="absolute right-3 grid h-11 w-11 place-items-center rounded-full bg-white/10 text-white
-          transition-colors duration-200 hover:bg-white/25 sm:right-6"
+        className="absolute right-2 sm:right-6 grid h-11 w-11 place-items-center rounded-full bg-white/10 text-white
+          transition-colors duration-200 hover:bg-white/25"
       >
         <ChevronRightIcon />
       </button>

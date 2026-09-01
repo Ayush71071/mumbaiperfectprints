@@ -26,12 +26,12 @@ export default function Services() {
             >
               <article
                 className="group flex h-full flex-col items-center rounded-2xl border border-gray-100 bg-white
-                  px-4 py-7 text-center shadow-card transition-all duration-300
-                  hover:-translate-y-1.5 hover:border-purple-brand/20 hover:shadow-card-hover sm:px-5"
+                  px-5 py-8 text-center shadow-card transition-all duration-300
+                  hover:-translate-y-1.5 hover:border-purple-brand/20 hover:shadow-card-hover"
               >
                 <span
                   className={`mb-4 grid h-16 w-16 shrink-0 place-items-center rounded-full transition-transform
-                    duration-300 group-hover:scale-110 ${serviceTints[tint]}`}
+                    duration-300 group-hover:scale-110 group-active:scale-95 ${serviceTints[tint]}`}
                   aria-hidden="true"
                 >
                   <Icon className="h-8 w-8" />

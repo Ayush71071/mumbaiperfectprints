@@ -27,7 +27,7 @@ export default function ContactBanner() {
               >
                 <span
                   className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-white/20
-                    transition-transform duration-200 group-hover:scale-110"
+                    transition-transform duration-200 group-hover:scale-110 group-active:scale-95"
                   aria-hidden="true"
                 >
                   <PhoneIcon className="h-5 w-5" />
@@ -46,12 +46,12 @@ export default function ContactBanner() {
               >
                 <span
                   className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-white/20
-                    transition-transform duration-200 group-hover:scale-110"
+                    transition-transform duration-200 group-hover:scale-110 group-active:scale-95"
                   aria-hidden="true"
                 >
                   <MailIcon className="h-5 w-5" />
                 </span>
-                <span className="break-all font-display text-[15px] font-semibold sm:text-[17px]">
+                <span className="break-words font-display text-[15px] font-semibold sm:text-[17px]">
                   {business.email.display}
                 </span>
               </a>

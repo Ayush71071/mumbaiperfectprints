@@ -62,9 +62,9 @@ export default function Chatbot() {
   }
 
   return (
-    <aside className="chatbot fixed bottom-5 right-5 z-40 sm:bottom-7 sm:right-7" aria-label="Perfect Prints assistant">
+    <aside className="chatbot fixed bottom-20 right-5 z-40 sm:bottom-24 sm:right-7" aria-label="Perfect Prints assistant">
       {open && (
-        <div className="chatbot-panel mb-3 flex w-[min(420px,calc(100vw-2rem))] flex-col overflow-hidden rounded-[24px] bg-white shadow-[0_18px_60px_rgba(20,21,43,0.2)] ring-1 ring-black/5">
+        <div className="chatbot-panel mb-3 flex w-[min(360px,calc(100vw-1rem))] flex-col overflow-hidden rounded-[24px] bg-white shadow-[0_18px_60px_rgba(20,21,43,0.2)] ring-1 ring-black/5">
           <div className="gradient-bg flex items-start justify-between gap-4 px-5 py-5 text-white">
             <div>
               <p className="font-display text-[19px] font-bold">Print assistant</p>
@@ -83,7 +83,7 @@ export default function Chatbot() {
           <div className="max-h-[360px] space-y-3 overflow-y-auto bg-[#fbfaff] px-4 py-5" aria-live="polite">
             {messages.map(({ from, text }, index) => (
               <div key={`${from}-${index}`} className={from === 'user' ? 'flex justify-end' : ''}>
-                <div className={`max-w-[92%] rounded-2xl px-4 py-3 text-[14px] leading-relaxed ${from === 'user' ? 'rounded-br-sm bg-purple-brand text-white' : 'rounded-bl-sm bg-white text-textdark shadow-sm ring-1 ring-black/5'}`}>
+                <div className={`max-w-[95%] rounded-2xl px-4 py-3 text-[14px] leading-relaxed ${from === 'user' ? 'rounded-br-sm bg-purple-brand text-white' : 'rounded-bl-sm bg-white text-textdark shadow-sm ring-1 ring-black/5'}`}>
                   {text}
                 </div>
               </div>
@@ -99,7 +99,7 @@ export default function Chatbot() {
                   key={key}
                   type="button"
                   onClick={() => selectQuestion(key)}
-                  className="rounded-full border border-purple-brand/25 px-3.5 py-2 text-left text-[12px] font-medium text-purple-brand transition-colors hover:bg-purple-brand hover:text-white"
+                  className="rounded-full border border-purple-brand/25 px-4 py-2.5 text-left text-[12px] font-medium text-purple-brand transition-colors hover:bg-purple-brand hover:text-white active:scale-95 min-h-[36px]"
                 >
                   {label}
                 </button>

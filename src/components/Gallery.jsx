@@ -40,8 +40,8 @@ export default function Gallery() {
                 />
                 <span
                   className="absolute inset-x-0 bottom-0 translate-y-full bg-gradient-to-t from-black/75 to-transparent
-                    px-3 pb-3 pt-8 text-left font-display text-[13px] font-medium text-white transition-transform
-                    duration-300 group-hover:translate-y-0 group-focus-visible:translate-y-0"
+                    px-3 pb-3 pt-8 text-left font-display text-[14px] font-medium text-white transition-transform
+                    duration-300 group-hover:translate-y-0 group-focus-visible:translate-y-0 group-active:translate-y-0"
                 >
                   {item.caption}
                 </span>
